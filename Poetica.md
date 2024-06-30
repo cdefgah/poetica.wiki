@@ -20,7 +20,7 @@
 
 ![poetica-releases-page](./media/poetica-releases-page.png)
 
-4. Из раскрытого списка `Assets` скачайте файл `poetica-x.xx-distrib.zip`, где `x.xx` - номер версии.
+4. Из раскрытого списка `Assets` скачайте файл `poetica-x.xx-distrib.zip`, где `x.xx` - номер версии. Выбирайте самую последнюю версию, если, конечно, у вас нет весомого повода поступить иначе.
 
 ![poetica-releases-page-expanded-assets](./media/poetica-releases-page-expanded-assets.png)
 
